@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "linkheader-tools"
+version = "0.1.0"
+description = "Tiny dependency-free helpers for parsing and building HTTP Link headers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "MartiAble", email = "MartiAble@users.noreply.github.com" }
+]
+keywords = ["http", "link", "headers", "pagination", "web"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://github.com/MartiAble/linkheader-tools"
+Repository = "https://github.com/MartiAble/linkheader-tools"
+Issues = "https://github.com/MartiAble/linkheader-tools/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/linkheader_tools"]
